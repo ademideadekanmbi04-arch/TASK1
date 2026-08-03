@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <!-- 1. <h1 id="title">Welcome</h1>
+<p class="text">Paragraph One</p>
+<p class="text">Paragraph Two</p>
+
+<img id="logo" src="logo.png">
+
+<button id="btn">Click Me</button>
+
+Use JavaScript to:
+
+Select the heading using getElementById()
+Select all paragraphs using querySelectorAll()
+Select the button using querySelector()
+Select the image using getElementById()
+Print each selected element to the console
+
+Challenge
+
+Select only the second paragraph -->
+
+    <h1 id="title">Welcome</h1>
+    <p class="text">Paragraph One</p>
+    <p class="text">Paragraph Two</p>
+    <img id="logo" src="logo.png" alt="Logo">
+    <button id="btn">Click Me</button>
+
+    <script>
+        const heading = document.getElementById('title');
+        const paragraphs = document.querySelectorAll('.text');
+        const button = document.querySelector('#btn');
+        const image = document.getElementById('logo');
+
+        console.log("Heading:", heading);
+        console.log("Paragraphs:", paragraphs);
+        console.log("Button:", button);
+        console.log("Image:", image);
+    </script>
+
+
+
+<!-- 2. Identify and correct the common mistakes.
+
+(a.) const title = document.querySelector("title");
+
+title.innerHTML = "Hello";
+
+What's wrong in the above code?
+Fix it.
+
+(b.) const button = document.querySelector("#btn");
+button.addEventListener("onclick", function(){
+    alert("Clicked");
+});
+What's wrong in the above code?
+Fix it -->
+    <h1 id="title">Old Text</h1>
+    <button id="btn">Click Me</button>
+
+    <script>
+    
+        const title = document.querySelector("#title");
+        title.innerHTML = "Hello";
+
+        const butto = document.querySelector("#btn");
+        button.addEventListener("click", function(){
+            alert("Clicked");
+        });
+
+        const buttn = document.querySelector("#btn");
+
+button.addEventListener("click", function(){
+    alert("Clicked");
+});
+
+    </script>
+
+
+<!-- 3. <h2 id="heading">
+JavaScript is Fun!
+</h2>
+
+Use JavaScript to:
+
+Change text color
+Change background
+Increase font size
+Center the text
+Add padding -->
+
+    <h2 id="heading">JavaScript is Fun!</h2>
+
+    <script>
+        const myHeading = document.querySelector("#heading");
+        
+        myHeading.style.color = "white";
+        myHeading.style.backgroundColor = "darkblue";
+        myHeading.style.fontSize = "40px";
+        myHeading.style.textAlign = "center";
+        myHeading.style.padding = "20px";
+    </script>
+
+<!-- 
+4. <p id="message">****</p>
+<button id="show">Reveal</button>
+
+Task
+
+When the button is clicked,
+
+****
+
+becomes
+
+Welcome to JavaScript!
+
+Bonus
+
+Click again to hide it.
+
+(Hint: Use a boolean variable.) -->
+
+    <p id="message">****</p>
+    <button id="show">Reveal</button>
+
+    <script>
+        const messagePara = document.querySelector("#message");
+        const revealBtn = document.querySelector("#show");
+
+        let isRevealed = false;
+
+        revealBtn.addEventListener("click", function() {
+            
+            if (isRevealed === false) {
+                messagePara.textContent = "Welcome to JavaScript!";
+                revealBtn.textContent = "Hide";
+                isRevealed = true; 
+            } else {
+
+                messagePara.textContent = "****";
+                revealBtn.textContent = "Reveal";
+                isRevealed = false; 
+            }
+            
+        });
+    </script>
+
+
+<!-- 5. Create a box.
+
+When mouse enters
+
+Blue
+
+When mouse leaves
+
+Gray
+
+Bonus
+
+Increase its size while hovering.
+
+Students practice
+
+mouseover
+mouseout -->
+
+    <div id="myBox"></div>
+
+    <script>
+        const box = document.querySelector("#myBox");
+
+        box.addEventListener("mouseover", function() {
+            box.style.backgroundColor = "blue"; 
+            
+            box.style.width = "200px";
+            box.style.height = "200px";
+        });
+
+        box.addEventListener("mouseout", function() {
+            box.style.backgroundColor = "gray"; 
+                        box.style.width = "150px";
+            box.style.height = "150px";
+        });
+    </script>
+
+</body>
+</html>
